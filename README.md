@@ -1,48 +1,13 @@
-# 👋 Hi, I'm Victor Salinas
+# 💫 About Me:
+🔭I'm currently working on a full-stack cross-platform cultural agenda app using Flutter, Node.js, and Docker<br><br>👯I'm looking to collaborate on open-source projects or scalable applications<br><br>🤝I'm looking for help with advanced deployments and mastering DevOps practices<br><br>🌱I'm currently learning Software Architecture and advanced Database management
 
-[cite_start]I am a Software Engineering student at the Universitat Politècnica de Catalunya (UPC) in Barcelona, Spain[cite: 1, 2, 3]. [cite_start]I am passionate about solving complex problems, designing scalable architectures, and developing full-stack applications[cite: 17, 18, 19].
 
-[cite_start]🎓 Currently pursuing a Bachelor's Degree in Computer Science - Software Engineering, expected to graduate in 2027[cite: 5, 6].
+## 🌐 Socials:
+[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/vicsalmon) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/victor-salinas-montanuy) 
 
----
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Rails](https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=vicsalmon&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🛠️ Technical Stack
-
-**Programming Languages:**
-C++ | C | Java | Python | JavaScript | TypeScript | SQL | R | Bash | Assembly | [cite_start]HTML [cite: 12]
-
-**Tools & Technologies:**
-Node.js | Flutter | MySQL | Redis | Docker | OpenGL | UML | VS Code | IntelliJ | Android Studio | [cite_start]PIC Microcontrollers [cite: 13]
-
----
-
-## 🚀 Featured Projects
-
-### 🏛️ CultuCat - Cultural Agenda App
-[cite_start]*Feb 2026 - Present* [cite: 16]
-
-[cite_start]A full-stack cross-platform application developed to explore cultural events, integrated with the Generalitat de Catalunya's Open Data API[cite: 16, 17].
-* [cite_start]**Tech Stack:** TypeScript, Node.js, Flutter, MySQL, Redis, Docker[cite: 16].
-* [cite_start]**Key Features:** Scalable architecture using Docker on Ubuntu Server, automated CI/CD pipelines via GitHub Actions, and a real-time group decision system using WebSockets and Redis[cite: 18, 19].
-
-### 📊 Survey & Clustering System
-[cite_start]*Sep 2025 - Jan 2026* [cite: 20]
-
-[cite_start]A comprehensive survey management system built from scratch to collect and process user data[cite: 22].
-* [cite_start]**Tech Stack:** Java, Object-Oriented Programming (OOP)[cite: 20].
-* [cite_start]**Key Features:** Engineered data clustering algorithms to analyze responses and group users with similar patterns[cite: 23, 24].
-
-### 🛶 River Navigation Simulator
-[cite_start]*Feb 2024 - Jun 2024* [cite: 25]
-
-[cite_start]A routing simulation for a boat navigating through a network of villages connected by a river system[cite: 26].
-* [cite_start]**Tech Stack:** C++, Data Structures[cite: 25].
-* [cite_start]**Key Features:** Environment modeled using binary tree data structures to optimize pathfinding, featuring complex memory allocation and recursive algorithms[cite: 27, 28].
-
----
-
-## 📫 Connect with me
-
-* [cite_start]**LinkedIn:** [victor-salinas-montanuy](https://www.linkedin.com/in/victor-salinas-montanuy) [cite: 2]
-* [cite_start]**Email:** [visamon2005@gmail.com](mailto:visamon2005@gmail.com) [cite: 2]
-* [cite_start]**Languages:** English (C1 - Advanced), Spanish (Native), Catalan (Native)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
